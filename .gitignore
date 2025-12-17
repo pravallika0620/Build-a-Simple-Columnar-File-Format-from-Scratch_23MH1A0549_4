@@ -1,0 +1,4 @@
+*.ccf
+output.csv
+roundtrip.csv
+__pycache__/
